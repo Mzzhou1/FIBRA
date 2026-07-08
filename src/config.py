@@ -1,0 +1,18 @@
+import multiprocessing
+
+BLOCK_SIZE = 5000 
+
+MINIBLOCK_SIZE = 1000 
+
+USE_MEMORY_MAPPING = True
+MMAP_CACHE_SIZE = 10  
+
+NUM_CORES = multiprocessing.cpu_count()
+
+BROTLI_QUALITY = 5 
+BROTLI_LGWIN = 20 
+BROTLI_MODE = "text" 
+BROTLI_LGBLOCK = 0   
+BROTLI_THREADS = 1    
+
+QUAL_CEILING = 74

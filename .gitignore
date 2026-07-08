@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+*.fibra
+*.fibra.idx
+*.fastq
+
+.DS_Store
+Thumbs.db
